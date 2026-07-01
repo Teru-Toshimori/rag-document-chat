@@ -1,4 +1,5 @@
 import streamlit as st
+import requests
 
 st.set_page_config(
     page_title="RAG Document Chat",
@@ -46,7 +47,19 @@ st.header("🤖 AI回答")
 
 if send:
 
-    st.success("ここにAI回答が表示されます。")
+    response = requests.post(
+
+        "http://backend:8000/chat",
+
+        json={
+            "question": question
+        }
+
+    )
+
+    answer = response.json()["answer"]
+
+    st.success(answer)
 
 else:
 
