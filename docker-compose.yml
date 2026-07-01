@@ -1,3 +1,24 @@
-version: "3.9"
-
 services:
+
+  frontend:
+    build: ./frontend
+    container_name: rag_frontend
+
+    ports:
+      - "8501:8501"
+
+    volumes:
+      - ./frontend:/app
+
+    depends_on:
+      - backend
+
+  backend:
+    build: ./backend
+    container_name: rag_backend
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      - ./backend:/app
