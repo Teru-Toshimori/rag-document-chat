@@ -1,2 +1,7 @@
 fastapi
 uvicorn[standard]
+google-cloud-storage
+python-multipart
+
+google-genai
+python-dotenv

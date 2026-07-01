@@ -22,3 +22,7 @@ services:
 
     volumes:
       - ./backend:/app
+      - ./credentials:/app/credentials:ro
+
+    env_file:
+      - .env

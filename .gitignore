@@ -1,18 +1,33 @@
+# 環境変数
+.env
+.env.*
+
+# Google Cloud認証情報
+credentials/
+
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
+
+# 仮想環境
+venv/
 .venv/
 
-# Node
-node_modules/
-
-# Environment
-.env
-
-# VSCode
+# VS Code
 .vscode/
 
-# Docker
+# Streamlit
+.streamlit/
+
+# FAISS
+faiss_index/
+*.faiss
+*.pkl
+
+# アップロードファイル
+uploads/
+
+# ログ
 *.log
 
 # OS
